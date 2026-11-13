@@ -1,0 +1,67 @@
+calendar 2025-05-20 -> 2025-12-30 (155 dates), 10789 symbols
+events in cache 3246; with news field 3246; usable 3234
+dropped for missing forward data, by horizon: {1: 28, 5: 90, 10: 233, 20: 454}
+NEWS 1697  NO-NEWS 1537
+
+All numbers: signed (long up-gaps, short down-gaps), excess over the equal-weighted universe, net of 0.20% round trip. t = Newey-West on the per-day series.
+
+== PRIMARY: NEWS, h = 5 ==
+NEWS full                          n= 1660 days=122  mean/event  +0.587%  mean/day  +0.513%  t=+1.06  win 51.6%  ex-top10  +0.128%
+NEWS H1 (2025-07..12)              n= 1660 days=122  mean/event  +0.587%  mean/day  +0.513%  t=+1.06  win 51.6%  ex-top10  +0.128%
+NEWS H2 (2026-01..)                (no events)
+NO-NEWS full                       n= 1496 days=121  mean/event  +1.754%  mean/day  +1.263%  t=+1.13  win 50.4%  ex-top10  -0.337%
+NEWS minus NO-NEWS (per event): -1.167%
+
+  criterion 1: FAIL  mean > 0 and t >= 2.0
+  criterion 2: FAIL  > 0 in H1 and H2
+  criterion 3: FAIL  NEWS > NO-NEWS
+  criterion 4: PASS  > 0 without top 10 events
+  criterion 5: PASS  >= 500 NEWS events
+
+VERDICT: FAIL
+
+== Descriptive (not scored) ==
+NEWS h=1                           n= 1691 days=126  mean/event  -0.062%  mean/day  -0.102%  t=-0.41  win 47.3%  ex-top10  -0.305%
+NO-NEWS h=1                        n= 1527 days=125  mean/event  +0.270%  mean/day  +0.373%  t=+0.51  win 43.9%  ex-top10  -0.577%
+NEWS h=5                           n= 1660 days=122  mean/event  +0.587%  mean/day  +0.513%  t=+1.06  win 51.6%  ex-top10  +0.128%
+NO-NEWS h=5                        n= 1496 days=121  mean/event  +1.754%  mean/day  +1.263%  t=+1.13  win 50.4%  ex-top10  -0.337%
+NEWS h=10                          n= 1600 days=117  mean/event  +0.124%  mean/day  +0.048%  t=+0.08  win 49.4%  ex-top10  -0.387%
+NO-NEWS h=10                       n= 1413 days=116  mean/event  +1.650%  mean/day  +1.640%  t=+1.37  win 50.3%  ex-top10  -1.651%
+NEWS h=20                          n= 1491 days=107  mean/event  -0.633%  mean/day  -0.961%  t=-0.97  win 48.7%  ex-top10  -1.324%
+NO-NEWS h=20                       n= 1301 days=106  mean/event  -2.452%  mean/day  -2.231%  t=-0.86  win 48.3%  ex-top10  -6.296%
+
+NEWS up gaps h=5                   n=  961 days=118  mean/event  +0.693%  mean/day  +0.453%  t=+0.47  win 50.4%  ex-top10  -0.071%
+NEWS down gaps h=5                 n=  699 days=117  mean/event  +0.441%  mean/day  -2.067%  t=-1.44  win 53.4%  ex-top10  -0.120%
+NO-NEWS up gaps h=5                n=  858 days=115  mean/event  +4.149%  mean/day  +4.476%  t=+1.31  win 48.6%  ex-top10  +0.513%
+NO-NEWS down gaps h=5              n=  638 days=112  mean/event  -1.466%  mean/day  -2.116%  t=-1.54  win 52.8%  ex-top10  -2.038%
+
+NEWS h=5, raw (no market adj.)     n= 1660 days=122  mean/event  +0.681%  mean/day  +0.589%  t=+1.15  win 52.0%  ex-top10  +0.221%
+NO-NEWS h=5, raw                   n= 1496 days=121  mean/event  +1.789%  mean/day  +1.343%  t=+1.17  win 50.1%  ex-top10  -0.305%
+
+######## robust (post-hoc, not scored)
+== all usable events ==
+NEWS h=1                     n= 1691 mean  -0.06%  winsor1%  -0.07% (t=-0.95)  median  -0.22%  win 47.3%
+NO-NEWS h=1                  n= 1527 mean  +0.27%  winsor1%  -0.42% (t=-1.70)  median  -0.53%  win 43.9%
+NEWS h=5                     n= 1660 mean  +0.59%  winsor1%  +0.50% (t=+0.63)  median  +0.35%  win 51.6%
+NO-NEWS h=5                  n= 1496 mean  +1.75%  winsor1%  +0.87% (t=+1.14)  median  +0.10%  win 50.4%
+NEWS h=10                    n= 1600 mean  +0.12%  winsor1%  +0.07% (t=-0.24)  median  -0.20%  win 49.4%
+NO-NEWS h=10                 n= 1413 mean  +1.65%  winsor1%  +1.01% (t=+1.02)  median  +0.13%  win 50.3%
+NEWS h=20                    n= 1491 mean  -0.63%  winsor1%  -0.73% (t=-0.99)  median  -0.56%  win 48.7%
+NO-NEWS h=20                 n= 1301 mean  -2.45%  winsor1%  -2.63% (t=-0.99)  median  -0.89%  win 48.3%
+NEWS up h=5                  n=  961 mean  +0.69%  winsor1%  +0.41% (t=+0.12)  median  +0.04%  win 50.4%
+NEWS down h=5                n=  699 mean  +0.44%  winsor1%  +0.61% (t=-1.31)  median  +0.72%  win 53.4%
+NO-NEWS up h=5               n=  858 mean  +4.15%  winsor1%  +1.46% (t=+1.09)  median  -0.26%  win 48.6%
+NO-NEWS down h=5             n=  638 mean  -1.47%  winsor1%  +0.39% (t=-0.55)  median  +0.54%  win 52.8%
+== split-like windows removed ==
+NEWS h=1                     n= 1689 mean  -0.03%  winsor1%  -0.08% (t=-0.96)  median  -0.22%  win 47.2%
+NO-NEWS h=1                  n= 1526 mean  -0.37%  winsor1%  -0.43% (t=-1.77)  median  -0.54%  win 43.8%
+NEWS h=5                     n= 1658 mean  +0.59%  winsor1%  +0.50% (t=+0.65)  median  +0.35%  win 51.6%
+NO-NEWS h=5                  n= 1485 mean  +0.59%  winsor1%  +0.55% (t=+0.88)  median  +0.01%  win 50.2%
+NEWS h=10                    n= 1598 mean  +0.11%  winsor1%  +0.03% (t=-0.27)  median  -0.20%  win 49.4%
+NO-NEWS h=10                 n= 1390 mean  +0.51%  winsor1%  +0.48% (t=+0.46)  median  +0.08%  win 50.1%
+NEWS h=20                    n= 1490 mean  -0.68%  winsor1%  -0.80% (t=-1.04)  median  -0.60%  win 48.7%
+NO-NEWS h=20                 n= 1251 mean  -0.09%  winsor1%  -0.03% (t=+0.00)  median  -0.77%  win 48.5%
+NEWS up h=5                  n=  961 mean  +0.69%  winsor1%  +0.41% (t=+0.12)  median  +0.04%  win 50.4%
+NEWS down h=5                n=  697 mean  +0.44%  winsor1%  +0.64% (t=-1.21)  median  +0.72%  win 53.4%
+NO-NEWS up h=5               n=  851 mean  +0.79%  winsor1%  +0.73% (t=+0.36)  median  -0.32%  win 48.2%
+NO-NEWS down h=5             n=  634 mean  +0.32%  winsor1%  +0.41% (t=-0.31)  median  +0.54%  win 52.8%

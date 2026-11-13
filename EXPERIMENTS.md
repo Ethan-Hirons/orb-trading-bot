@@ -667,3 +667,14 @@ own paper account, once Ethan creates it. Looks at 180 days (report), 365 and 73
 alpha ≤ 0) and 1,095 (final: t ≥ 1.645, total return > 0, drawdown ≥ −25%, positive without the
 best 10 days). P(pass) is about 40–45% if the 2016–2026 edge is real, about 8% if the
 2021–2026 edge is, and ≤ 5% if there is none.
+
+## E21: multi-day drift after news gaps  ⛔ FAIL on the testable half (2025-07..12)
+
+Pre-registered in `PREREG-NEWSDRIFT-2026-11-13.md`, analysis `ANALYSIS-2026-11-13-newsdrift.md`.
+Enter at the gap-day close, hold 5 days, long up gaps and short down gaps, excess over the
+universe, net of 0.20%. NEWS gaps: +0.59%, t = 1.06 (needs 2.0); +0.50%, t = 0.65 once split
+artifacts are removed. NEWS minus NO-NEWS is about 0, so Chan's news/no-news contrast is absent.
+Drift fades to ~0 at 10 days and turns negative at 20. 2026 could not be tested (the 2026
+pickles hold no daily returns and Alpaca is unreachable from these shells). Closed: no re-runs
+with other horizons, gap sizes, news windows or costs. The cache's daily bars are unadjusted,
+so reverse splits must be handled before any further test on it.
