@@ -69,3 +69,12 @@ a pass.
 - **FAIL:** E21 closed. No re-runs with other horizons, thresholds, costs or news windows.
 - **PASS:** a separate PREREG for a paper forward test, written before it starts. Nothing goes
   live off a backtest.
+
+## Amendment, 2026-11-13, before any outcome was computed
+
+The Data section names one file, but E14's 278 sessions are split across all three
+`.sweep_cache` pickles (`71c6…` = 2025-07 to 2025-12, 128 days; `dc6f…` and `a84b…` = 2026).
+Extracting the first file showed this (its calendar ends 2025-12-30). The intended data set
+was always "the 278 sessions E14 used" and the H1/H2 split needs 2026, so all three files are
+used. Events, horizons, costs and criteria are unchanged. No forward return had been computed
+when this was written.
